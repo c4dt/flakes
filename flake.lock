@@ -7,11 +7,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796714776,
-        "narHash": "sha256-Dr3pI/IWli9cDGX45xsNHVketLAyYWmiFCKRKtsynDM=",
+        "lastModified": 1796714919,
+        "narHash": "sha256-OuaJ4qYlKkc5HeLNodA/qiqlC3aP66fu43in2PYOv+c=",
         "ref": "c4dt",
-        "rev": "7b0b37923a44af2779a8bfeb74d6d0b2cc5662e0",
-        "revCount": 2508,
+        "rev": "54ac036663003e6a4299853af75b22b665c9f2cb",
+        "revCount": 2509,
         "type": "git",
         "url": "https://git.coopcloud.tech/c4dt/abra.git"
       },
